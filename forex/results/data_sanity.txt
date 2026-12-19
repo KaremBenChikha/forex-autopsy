@@ -1,0 +1,10 @@
+USDJPY: 1,099,661 bars 2012-01-02 07:00:00 -> 2026-11-13 21:55:00
+   weekend bars left: 0   bars with high/low inconsistent: 0
+   gaps > 5 min on weekdays (excl. weekend): 1,592, > 1 hour: 1495 (incl. the weekly close)
+   trading window 8:30-10:35 Asia/Tokyo: weekdays 3880, with all 25 bars: 3769, with some missing: 90, with none: 21
+   incomplete window days by year: {2013: 1, 2016: 1, 2019: 2, 2020: 2, 2021: 2, 2022: 1, 2023: 75, 2024: 3, 2025: 2, 2026: 1}
+EURUSD: 1,099,822 bars 2012-01-02 07:00:00 -> 2026-11-13 21:55:00
+   weekend bars left: 0   bars with high/low inconsistent: 0
+   gaps > 5 min on weekdays (excl. weekend): 1,614, > 1 hour: 1488 (incl. the weekly close)
+   trading window 8:00-13:05 Europe/London: weekdays 3880, with all 61 bars: 3732, with some missing: 121, with none: 27
+   incomplete window days by year: {2012: 1, 2013: 1, 2014: 1, 2019: 1, 2023: 115, 2026: 2}

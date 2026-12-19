@@ -1,0 +1,95 @@
+{
+ "judge_version": "1.0",
+ "strategy": "Claude: three forex trades by the clock and the calendar [costs retail_1.0pip_0usd]",
+ "file": "strategy.py",
+ "file_sha1": "745d6d6047b7f2a34cd4b7758c133c93d606e564",
+ "feeds": [
+  "USDJPY_M5",
+  "EURUSD_M5"
+ ],
+ "account_started": "2021-01-01 00:00",
+ "late_start": true,
+ "account_dead": false,
+ "orders_cut_by_leverage_cap": 0,
+ "orders_rejected": 0,
+ "overall": {
+  "years": 5.866986082591832,
+  "end_value": 35596.77153734837,
+  "total_return": 2.5596771537348375,
+  "cagr": 0.24161036086242405,
+  "max_drawdown": 0.25225575535190425,
+  "calmar": 0.9577992007570667,
+  "score": 0.9577992007570667,
+  "trades": 1615,
+  "trades_per_year": 275.26910363601013,
+  "ranked": true
+ },
+ "by_year": [
+  {
+   "years": 0.999087383070956,
+   "end_value": 12195.863066844166,
+   "total_return": 0.2195863066844166,
+   "cagr": 0.21980747509074328,
+   "max_drawdown": 0.09221804555379938,
+   "calmar": 2.3835624987574593,
+   "score": 2.3835624987574593,
+   "year": 2021,
+   "trades": 383
+  },
+  {
+   "years": 1.9984029203741729,
+   "end_value": 26163.54876789716,
+   "total_return": 1.6163548767897158,
+   "cagr": 0.6181367902524995,
+   "max_drawdown": 0.1101999075784737,
+   "calmar": 5.609231476100126,
+   "score": 5.609231476100126,
+   "year": 2022,
+   "trades": 681
+  },
+  {
+   "years": 2.99771845767739,
+   "end_value": 28068.948657559562,
+   "total_return": 1.806894865755956,
+   "cagr": 0.4109851054061411,
+   "max_drawdown": 0.22343873543849127,
+   "calmar": 1.8393637280465096,
+   "score": 1.8393637280465096,
+   "year": 2023,
+   "trades": 983
+  },
+  {
+   "years": 3.999771845767739,
+   "end_value": 30442.379191886903,
+   "total_return": 2.0442379191886904,
+   "cagr": 0.32092008081592094,
+   "max_drawdown": 0.25225575535190425,
+   "calmar": 1.2722012243812948,
+   "score": 1.2722012243812948,
+   "year": 2024,
+   "trades": 1241
+  },
+  {
+   "years": 4.999087383070956,
+   "end_value": 34355.612190282365,
+   "total_return": 2.4355612190282363,
+   "cagr": 0.280026934837567,
+   "max_drawdown": 0.25225575535190425,
+   "calmar": 1.110091361233448,
+   "score": 1.110091361233448,
+   "year": 2025,
+   "trades": 1361
+  },
+  {
+   "years": 5.866986082591832,
+   "end_value": 35596.77153734837,
+   "total_return": 2.5596771537348375,
+   "cagr": 0.24161036086242405,
+   "max_drawdown": 0.25225575535190425,
+   "calmar": 0.9577992007570667,
+   "score": 0.9577992007570667,
+   "year": 2026,
+   "trades": 1615
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+EUR_USD fade 09:00-09:58 NY move, 10:00-11:00 NY     d0 n=4132/4174 net -2.66p (gross -0.60, cost 2.07) t=-8.24 win 43% 258/yr -11.0%/yr DD 84.7% yrs+ 0% BE -0.29x ex5% -5.47
+EUR_USD fade 09:00-09:58 NY move, 10:00-11:00 NY     d1 n=4131/4174 net -1.87p (gross -0.37, cost 1.50) t=-5.89 win 45% 258/yr -7.9%/yr DD 73.6% yrs+ 6% BE -0.25x ex5% -4.61
+USD_JPY fade 09:00-09:58 NY move, 10:00-11:00 NY     d0 n=4128/4174 net -2.90p (gross -0.71, cost 2.19) t=-10.69 win 42% 258/yr -11.8%/yr DD 86.7% yrs+ 0% BE -0.32x ex5% -5.10
+USD_JPY fade 09:00-09:58 NY move, 10:00-11:00 NY     d1 n=4127/4174 net -2.04p (gross -0.35, cost 1.69) t=-7.86 win 45% 258/yr -8.5%/yr DD 75.9% yrs+ 0% BE -0.20x ex5% -4.13
+EUR_USD fade 00:00-07:00 London move, 07:00-10:00    d0 n=4124/4174 net -2.43p (gross -0.68, cost 1.75) t=-5.91 win 43% 258/yr -10.1%/yr DD 82.1% yrs+ 6% BE -0.39x ex5% -6.10
+EUR_USD fade 00:00-07:00 London move, 07:00-10:00    d1 n=4124/4174 net -1.95p (gross -0.38, cost 1.56) t=-4.67 win 44% 258/yr -8.3%/yr DD 75.2% yrs+ 6% BE -0.25x ex5% -5.69
+EUR_USD short Friday 12:00-16:00 London              d0 n=829/834 net -2.09p (gross -0.25, cost 1.84) t=-1.64 win 39% 52/yr -1.9%/yr DD 28.6% yrs+ 44% BE -0.13x ex5% -7.57
+EUR_USD short Friday 12:00-16:00 London              d1 n=828/834 net -2.11p (gross -0.25, cost 1.87) t=-1.66 win 38% 52/yr -1.9%/yr DD 28.8% yrs+ 31% BE -0.13x ex5% -7.61

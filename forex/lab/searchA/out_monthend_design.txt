@@ -1,0 +1,24 @@
+
+== GBP_USD month-end, trade in the direction implied by US-minus-foreign MTD equity return (DESIGN) ==
+LBD 10:00-15:58                  d0 n=191/191 net +5.04p (gross +7.72, cost 2.67) t=+1.25 win 41% 12/yr +0.7%/yr DD 8.6% yrs+ 56% BE 2.89x ex5% -2.75
+LBD 10:00-15:58                  d1 n=191/191 net +6.17p (gross +8.71, cost 2.54) t=+1.55 win 45% 12/yr +0.9%/yr DD 7.9% yrs+ 50% BE 3.42x ex5% -1.47
+LBD 14:00-15:58                  d0 n=191/191 net -1.42p (gross +1.13, cost 2.55) t=-0.49 win 45% 12/yr -0.2%/yr DD 10.9% yrs+ 44% BE 0.44x ex5% -6.63
+LBD 14:00-15:58                  d1 n=191/191 net -1.27p (gross +1.22, cost 2.49) t=-0.44 win 45% 12/yr -0.2%/yr DD 10.4% yrs+ 44% BE 0.49x ex5% -6.50
+LBD 15:00-15:58                  d0 n=191/191 net +1.01p (gross +4.24, cost 3.23) t=+0.40 win 49% 12/yr +0.1%/yr DD 6.3% yrs+ 50% BE 1.31x ex5% -3.42
+LBD 15:00-15:58                  d1 n=191/191 net +1.80p (gross +4.38, cost 2.58) t=+0.72 win 48% 12/yr +0.3%/yr DD 5.1% yrs+ 50% BE 1.70x ex5% -2.31
+LBD 15:30-15:58                  d0 n=191/191 net -2.79p (gross -0.26, cost 2.54) t=-1.45 win 45% 12/yr -0.4%/yr DD 7.3% yrs+ 25% BE -0.10x ex5% -6.16
+LBD 15:30-15:58                  d1 n=191/191 net -1.97p (gross +0.53, cost 2.50) t=-1.01 win 46% 12/yr -0.3%/yr DD 5.5% yrs+ 25% BE 0.21x ex5% -5.28
+LBD post 16:05-17:00 (reverse)   d0 n=191/191 net -1.39p (gross +1.14, cost 2.53) t=-0.80 win 43% 12/yr -0.2%/yr DD 5.9% yrs+ 38% BE 0.45x ex5% -4.53
+LBD post 16:05-17:00 (reverse)   d1 n=191/191 net -1.76p (gross +0.77, cost 2.53) t=-1.03 win 43% 12/yr -0.3%/yr DD 6.1% yrs+ 31% BE 0.31x ex5% -4.84
+
+== USD_JPY month-end, trade in the direction implied by US-minus-foreign MTD equity return (DESIGN) ==
+LBD 10:00-15:58                  d0 n=191/191 net +5.87p (gross +7.61, cost 1.74) t=+2.39 win 57% 12/yr +0.9%/yr DD 3.0% yrs+ 69% BE 4.37x ex5% +1.27
+LBD 10:00-15:58                  d1 n=191/191 net +5.98p (gross +7.71, cost 1.73) t=+2.40 win 55% 12/yr +0.9%/yr DD 3.4% yrs+ 69% BE 4.46x ex5% +1.24
+LBD 14:00-15:58                  d0 n=191/191 net +2.00p (gross +3.72, cost 1.72) t=+1.11 win 54% 12/yr +0.3%/yr DD 3.9% yrs+ 62% BE 2.16x ex5% -0.93
+LBD 14:00-15:58                  d1 n=191/191 net +1.80p (gross +3.48, cost 1.68) t=+0.99 win 54% 12/yr +0.3%/yr DD 4.6% yrs+ 56% BE 2.07x ex5% -1.16
+LBD 15:00-15:58                  d0 n=191/191 net +1.35p (gross +3.50, cost 2.15) t=+0.96 win 53% 12/yr +0.2%/yr DD 2.7% yrs+ 50% BE 1.63x ex5% -0.97
+LBD 15:00-15:58                  d1 n=191/191 net +1.98p (gross +3.72, cost 1.75) t=+1.39 win 53% 12/yr +0.3%/yr DD 3.4% yrs+ 62% BE 2.13x ex5% -0.38
+LBD 15:30-15:58                  d0 n=191/191 net +0.82p (gross +2.51, cost 1.69) t=+0.80 win 54% 12/yr +0.1%/yr DD 2.0% yrs+ 56% BE 1.48x ex5% -0.88
+LBD 15:30-15:58                  d1 n=191/191 net +0.69p (gross +2.37, cost 1.68) t=+0.65 win 51% 12/yr +0.1%/yr DD 3.3% yrs+ 62% BE 1.41x ex5% -0.94
+LBD post 16:05-17:00 (reverse)   d0 n=191/191 net -1.74p (gross -0.02, cost 1.71) t=-1.78 win 47% 12/yr -0.3%/yr DD 5.6% yrs+ 44% BE -0.01x ex5% -3.36
+LBD post 16:05-17:00 (reverse)   d1 n=191/191 net -1.86p (gross -0.15, cost 1.71) t=-1.96 win 47% 12/yr -0.3%/yr DD 5.4% yrs+ 38% BE -0.08x ex5% -3.37

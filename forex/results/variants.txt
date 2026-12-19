@@ -1,0 +1,4 @@
+size1_author   end $   23,464  CAGR  +15.6%  maxDD  10.0%  Calmar  1.57  trades 2011
+size1_ecn      end $   16,278  CAGR   +8.7%  maxDD  14.0%  Calmar  0.62  trades 1424
+size1_retail   end $   17,993  CAGR  +10.5%  maxDD  11.5%  Calmar  0.92  trades 1615
+no_yen_buy     end $   72,334  CAGR  +40.1%  maxDD  20.7%  Calmar  1.94  trades 1873

@@ -1,0 +1,1 @@
+Declared holdout set 2026-12-18 before any holdout run: R3_rp_spy_tlt_gld (only validation pass), nearest misses for reporting only: C3_6040_trend O1_spy_sma10 M2_adm_spy_scz_tlt L1_hfea_55_45_Q L2_hfea_sma10_M. Holdout results of misses cannot promote them.

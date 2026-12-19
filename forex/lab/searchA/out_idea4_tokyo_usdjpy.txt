@@ -1,0 +1,32 @@
+USD_JPY long 08:00-09:54 Tokyo, non-gotobi           d0 n=2761/2770 net -2.57p (gross -0.26, cost 2.30) t=-8.26 win 42% 173/yr -7.2%/yr DD 69.8% yrs+ 0% BE -0.11x ex5% -4.63
+USD_JPY long 08:00-09:54 Tokyo, non-gotobi           d1 n=2758/2770 net -2.65p (gross -0.33, cost 2.33) t=-8.50 win 44% 173/yr -7.4%/yr DD 71.0% yrs+ 6% BE -0.14x ex5% -4.72
+USD_JPY long 08:00-09:54 Tokyo, gotobi               d0 n=1138/1148 net -0.21p (gross +1.98, cost 2.19) t=-0.42 win 51% 71/yr -0.3%/yr DD 11.9% yrs+ 50% BE 0.90x ex5% -2.22
+USD_JPY long 08:00-09:54 Tokyo, gotobi               d1 n=1135/1148 net +0.04p (gross +2.27, cost 2.22) t=+0.08 win 52% 71/yr +0.0%/yr DD 9.5% yrs+ 44% BE 1.02x ex5% -2.05
+USD_JPY short 09:56-10:30 Tokyo, non-gotobi          d0 n=2765/2770 net -1.02p (gross +0.84, cost 1.87) t=-5.07 win 45% 173/yr -2.9%/yr DD 39.3% yrs+ 12% BE 0.45x ex5% -2.34
+USD_JPY short 09:56-10:30 Tokyo, non-gotobi          d1 n=2766/2770 net -1.12p (gross +0.74, cost 1.86) t=-5.58 win 44% 173/yr -3.2%/yr DD 41.9% yrs+ 6% BE 0.40x ex5% -2.43
+EUR_JPY long 08:00-09:54 Tokyo, gotobi               d0 n=846/1148 net -2.82p (gross +0.43, cost 3.26) t=-3.35 win 43% 53/yr -2.5%/yr DD 35.1% yrs+ 33% BE 0.13x ex5% -6.13
+EUR_JPY long 08:00-09:54 Tokyo, gotobi               d1 n=845/1148 net -2.61p (gross +0.65, cost 3.26) t=-3.00 win 44% 53/yr -2.3%/yr DD 33.2% yrs+ 25% BE 0.20x ex5% -6.00
+EUR_JPY short 09:56-10:30 Tokyo, gotobi              d0 n=845/1148 net -0.47p (gross +2.26, cost 2.74) t=-0.98 win 47% 53/yr -0.4%/yr DD 12.1% yrs+ 50% BE 0.83x ex5% -2.29
+EUR_JPY short 09:56-10:30 Tokyo, gotobi              d1 n=845/1148 net -0.80p (gross +1.91, cost 2.71) t=-1.68 win 46% 53/yr -0.7%/yr DD 15.1% yrs+ 25% BE 0.70x ex5% -2.60
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "forex/lab/searchA/idea4.py", line 23, in <module>
+    run(ins, "long 08:00-09:54 Tokyo, gotobi", (8, 0), (9, 54), +1, "Asia/Tokyo", sorted(G))
+  File "forex/lab/searchA/idea4.py", line 6, in run
+    S = SER.setdefault(ins, Series(ins, *y))
+                            ^^^^^^^^^^^^^^^
+  File "forex/lab/searchA/clock.py", line 9, in __init__
+    df = load_m1(ins, y0, y1)
+         ^^^^^^^^^^^^^^^^^^^^
+  File "forex/lab/searchA/lib.py", line 20, in load_m1
+    df = pd.concat([pd.read_parquet(f) for f in fs], ignore_index=True).drop_duplicates("time").sort_values("time")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".../site-packages/pandas/core/reshape/concat.py", line 382, in concat
+    op = _Concatenator(
+         ^^^^^^^^^^^^^^
+  File ".../site-packages/pandas/core/reshape/concat.py", line 445, in __init__
+    objs, keys = self._clean_keys_and_objs(objs, keys)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".../site-packages/pandas/core/reshape/concat.py", line 507, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate

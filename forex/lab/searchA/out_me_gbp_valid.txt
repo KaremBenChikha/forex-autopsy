@@ -1,0 +1,2 @@
+valid delay 0 n=36/36 net -2.39p (gross -0.17, cost 2.22) t=-0.53 win 42% 12/yr -0.5%/yr DD 3.0% yrs+ 33% BE -0.08x ex5% -6.01
+valid delay 1 n=36/36 net -0.82p (gross +1.14, cost 1.96) t=-0.17 win 50% 12/yr -0.2%/yr DD 2.8% yrs+ 33% BE 0.58x ex5% -4.65

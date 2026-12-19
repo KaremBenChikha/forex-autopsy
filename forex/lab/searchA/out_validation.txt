@@ -1,0 +1,10 @@
+gotobi short {'delay_s': 5} n=214/214 net +0.66p (gross +2.58, cost 1.92) t=+0.80 win 53% 72/yr +0.9%/yr DD 3.2% yrs+ 33% BE 1.35x ex5% -0.99
+gotobi short {'delay_s': 15} n=214/214 net +0.85p (gross +2.72, cost 1.87) t=+1.05 win 54% 72/yr +1.2%/yr DD 2.4% yrs+ 67% BE 1.46x ex5% -0.78
+gotobi short {'delay_s': 60} n=214/214 net +0.56p (gross +2.43, cost 1.87) t=+0.73 win 54% 72/yr +0.8%/yr DD 2.3% yrs+ 33% BE 1.30x ex5% -0.84
+gotobi short {'delay_s': 5, 'off_s': -10} n=214/214 net +1.47p (gross +3.38, cost 1.91) t=+1.76 win 57% 72/yr +2.3%/yr DD 2.8% yrs+ 67% BE 1.77x ex5% -0.20
+control 0 n=519/520 net -0.44p (gross +1.43, cost 1.87) t=-0.80 win 47% 174/yr -1.9%/yr DD 8.3% yrs+ 33% BE 0.76x ex5% -2.13
+control 1 n=519/520 net -0.94p (gross +0.90, cost 1.84) t=-1.72 win 45% 174/yr -3.7%/yr DD 10.8% yrs+ 33% BE 0.49x ex5% -2.63
+monthend 0 n=36/36 net -1.17p (gross +0.61, cost 1.79) t=-0.17 win 44% 12/yr -0.2%/yr DD 2.7% yrs+ 67% BE 0.34x ex5% -5.85
+monthend 1 n=36/36 net +1.62p (gross +3.41, cost 1.79) t=+0.23 win 47% 12/yr +0.2%/yr DD 2.8% yrs+ 67% BE 1.91x ex5% -3.28
+euro 09-13 0 n=777/781 net +0.73p (gross +2.39, cost 1.66) t=+0.91 win 51% 260/yr +3.0%/yr DD 7.4% yrs+ 67% BE 1.44x ex5% -2.21
+euro 09-13 1 n=777/781 net +0.23p (gross +1.87, cost 1.64) t=+0.28 win 50% 260/yr +0.8%/yr DD 9.0% yrs+ 67% BE 1.14x ex5% -2.72

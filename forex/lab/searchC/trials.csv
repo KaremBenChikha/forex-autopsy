@@ -1,0 +1,58 @@
+date,idea,params,period,n,net_pips,pct_yr,maxdd,t,pos_years,be_mult,note
+2026-12-18,h4 EUR_USD,"{""e"": ""12:00"", ""s"": ""08:00"", ""side"": -1}",design_sub,483,-0.415,-0.0098,0.0737,-0.23,0.5,0.7,debug run of the simulator (counts as a trial) | d5 net -0.61p -1.4%/y
+2026-12-18,h3 EUR_USD,{},design_sub,483,-0.574,-0.0027,0.0562,-0.02,0.5,0.62,debug run of the simulator (counts as a trial) | d5 net -0.02p +0.8%/y
+2026-12-18,h2 EUR_USD,{},design_sub,440,-3.982,-0.0775,0.205,-1.16,0.0,-1.49,debug run of the simulator (counts as a trial) | d5 net -3.02p -6.6%/y
+2026-12-18,h2 EUR_USD,"{""fade"": 1}",design_sub,440,3.194,0.0703,0.0602,1.05,0.5,3.0,debug run of the simulator (counts as a trial) | d5 net +1.87p +3.4%/y
+2026-12-18,h1 EUR_USD,"{""k"": 0.0}",design_sub,430,-2.032,-0.0647,0.1347,-2.21,0.0,-2.16,debug run of the simulator (counts as a trial) | d5 net -2.10p -6.7%/y
+2026-12-18,h1 EUR_GBP,"{""k"": 0.0}",design,2163,-1.358,-0.0909,0.659,-11.07,0.0,-0.55,pre-registered design run | d5 net -1.38p -9.2%/y
+2026-12-18,h1 EUR_GBP,"{""k"": 0.25}",design,1444,-1.883,-0.0743,0.5832,-10.47,0.09,-0.84,pre-registered design run | d5 net -1.86p -7.3%/y
+2026-12-18,h1 AUD_NZD,"{""k"": 0.0}",design,2342,-5.014,-0.2066,0.9221,-19.15,0.0,-1.22,pre-registered design run | d5 net -4.99p -20.6%/y
+2026-12-18,h1 AUD_NZD,"{""k"": 0.25}",design,1659,-5.49,-0.1685,0.8699,-16.96,0.0,-1.11,pre-registered design run | d5 net -5.49p -16.8%/y
+2026-12-18,h1 EUR_USD,"{""k"": 0.0}",design,2434,-1.833,-0.0853,0.6312,-8.92,0.0,-1.48,pre-registered design run | d5 net -1.84p -8.5%/y
+2026-12-18,h1 EUR_USD,"{""k"": 0.25}",design,1773,-1.51,-0.054,0.4632,-6.08,0.0,-0.82,pre-registered design run | d5 net -1.55p -5.4%/y
+2026-12-18,h2 EUR_USD,"{""ex"": ""12:00"", ""fade"": 0}",design,2479,-2.783,-0.1036,0.7022,-5.27,0.09,-0.67,pre-registered design run | d5 net -2.68p -10.3%/y
+2026-12-18,h2 EUR_USD,"{""ex"": ""15:30"", ""fade"": 0}",design,2479,-2.362,-0.0774,0.613,-2.71,0.27,-0.31,pre-registered design run | d5 net -2.37p -8.3%/y
+2026-12-18,h2 EUR_USD,"{""ex"": ""12:00"", ""fade"": 1}",design,2479,-0.352,-0.0252,0.3985,-1.11,0.36,0.79,pre-registered design run | d5 net -0.33p -2.4%/y
+2026-12-18,h2 EUR_USD,"{""ex"": ""15:30"", ""fade"": 1}",design,2479,-0.41,-0.0367,0.4968,-1.18,0.27,0.77,pre-registered design run | d5 net -0.56p -4.0%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""12:00"", ""fade"": 0}",design,2642,-4.139,-0.1265,0.7928,-5.55,0.18,-0.56,pre-registered design run | d5 net -4.10p -13.0%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""15:30"", ""fade"": 0}",design,2642,-3.86,-0.1198,0.7646,-4.06,0.18,-0.42,pre-registered design run | d5 net -3.63p -11.8%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""12:00"", ""fade"": 1}",design,2642,-0.281,-0.038,0.5314,-1.42,0.36,0.89,pre-registered design run | d5 net -0.01p -2.3%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""15:30"", ""fade"": 1}",design,2642,-0.376,-0.0327,0.5489,-0.89,0.36,0.86,pre-registered design run | d5 net -0.09p -1.2%/y
+2026-12-18,h1 EUR_USD,"{""ex"": ""12:00"", ""k"": 0.0, ""minw"": 10.0, ""re"": ""07:00"", ""rs"": ""00:00"", ""te"": ""10:00"", ""tgt"": 1}",design,2499,-1.843,-0.0736,0.577,-5.36,0.0,-1.82,H2 fade with limit orders at the Asian-range edge (h1 engine) | d5 net -1.81p -7.3%/y
+2026-12-18,h1 EUR_USD,"{""ex"": ""12:00"", ""k"": 0.0, ""minw"": 10.0, ""re"": ""07:00"", ""rs"": ""00:00"", ""te"": ""10:00"", ""tgt"": 0}",design,2499,-1.381,-0.0628,0.5676,-3.03,0.09,-0.37,H2 fade with limit orders at the Asian-range edge (h1 engine) | d5 net -1.37p -6.4%/y
+2026-12-18,h1 GBP_USD,"{""ex"": ""12:00"", ""k"": 0.0, ""minw"": 10.0, ""re"": ""07:00"", ""rs"": ""00:00"", ""te"": ""10:00"", ""tgt"": 1}",design,2648,-2.77,-0.1131,0.7483,-7.81,0.09,-1.92,H2 fade with limit orders at the Asian-range edge (h1 engine) | d5 net -2.84p -11.4%/y
+2026-12-18,h1 GBP_USD,"{""ex"": ""12:00"", ""k"": 0.0, ""minw"": 10.0, ""re"": ""07:00"", ""rs"": ""00:00"", ""te"": ""10:00"", ""tgt"": 0}",design,2648,-1.324,-0.0678,0.6309,-2.7,0.27,0.16,H2 fade with limit orders at the Asian-range edge (h1 engine) | d5 net -1.44p -7.1%/y
+2026-12-18,h3 EUR_USD,"{""ex"": ""15:30"", ""s0"": ""00:00"", ""s1"": ""10:00"", ""z"": ""L""}",design,2837,-1.222,-0.0337,0.3411,-1.7,0.18,0.25,pre-registered design run | d5 net -1.02p -2.7%/y
+2026-12-18,h3 EUR_USD,"{""ex"": ""16:30"", ""s0"": ""03:00"", ""s1"": ""10:30"", ""z"": ""N""}",design,2837,-1.625,-0.0468,0.481,-3.16,0.18,0.13,pre-registered design run | d5 net -1.32p -4.1%/y
+2026-12-18,h3 EUR_USD,"{""ex"": ""16:45"", ""s0"": ""17:00"", ""s1"": ""15:00"", ""z"": ""N""}",design,2828,-8.935,-0.2067,0.9217,-50.43,0.0,-3.61,INVALID: look-ahead bug (s0 after s1 on the same date); rerun with s0=p17:00. pre-registered design run | d5 net -8.72p -20.2%/y
+2026-12-18,h3 EUR_USD,"{""ex"": ""15:30"", ""rev"": 1, ""s0"": ""07:00"", ""s1"": ""12:00"", ""z"": ""L""}",design,2837,-1.892,-0.0601,0.5244,-3.45,0.09,-0.21,pre-registered design run | d5 net -1.79p -5.8%/y
+2026-12-18,h4 EUR_USD,"{""e"": ""13:00"", ""s"": ""08:00"", ""side"": -1, ""z"": ""L""}",design,2837,0.394,0.0065,0.1347,0.48,0.64,1.26,pre-registered design run | d5 net +0.35p +0.5%/y
+2026-12-18,h4 EUR_USD,"{""e"": ""16:30"", ""s"": ""12:00"", ""side"": 1, ""z"": ""N""}",design,2837,-0.828,-0.0238,0.2561,-1.96,0.27,0.56,pre-registered design run | d5 net -0.89p -2.5%/y
+2026-12-18,h3 GBP_USD,"{""ex"": ""15:30"", ""s0"": ""00:00"", ""s1"": ""10:00"", ""z"": ""L""}",design,2837,-2.84,-0.0592,0.496,-3.14,0.27,-0.22,pre-registered design run | d5 net -2.41p -5.0%/y
+2026-12-18,h3 GBP_USD,"{""ex"": ""16:30"", ""s0"": ""03:00"", ""s1"": ""10:30"", ""z"": ""N""}",design,2837,-2.142,-0.0475,0.4447,-3.33,0.09,0.19,pre-registered design run | d5 net -1.87p -4.2%/y
+2026-12-18,h3 GBP_USD,"{""ex"": ""16:45"", ""s0"": ""17:00"", ""s1"": ""15:00"", ""z"": ""N""}",design,2828,-9.934,-0.1972,0.9107,-51.25,0.0,-2.51,INVALID: look-ahead bug (s0 after s1 on the same date); rerun with s0=p17:00. pre-registered design run | d5 net -9.70p -19.3%/y
+2026-12-18,h3 GBP_USD,"{""ex"": ""15:30"", ""rev"": 1, ""s0"": ""07:00"", ""s1"": ""12:00"", ""z"": ""L""}",design,2837,-1.763,-0.0494,0.5201,-3.09,0.27,0.23,pre-registered design run | d5 net -2.02p -5.4%/y
+2026-12-18,h4 GBP_USD,"{""e"": ""13:00"", ""s"": ""08:00"", ""side"": -1, ""z"": ""L""}",design,2837,-1.105,-0.0219,0.2617,-1.12,0.36,0.54,pre-registered design run | d5 net -1.00p -2.0%/y
+2026-12-18,h4 GBP_USD,"{""e"": ""16:30"", ""s"": ""12:00"", ""side"": 1, ""z"": ""N""}",design,2837,-1.75,-0.0413,0.3806,-3.78,0.27,0.35,pre-registered design run | d5 net -1.56p -3.6%/y
+2026-12-18,h3 EUR_USD,"{""ex"": ""16:45"", ""s0"": ""p17:00"", ""s1"": ""15:00"", ""z"": ""N""}",design,2829,-1.316,-0.0432,0.4077,-7.58,0.09,0.32,H3 last-hour (fixed) | d5 net -1.23p -4.1%/y
+2026-12-18,h3 GBP_USD,"{""ex"": ""16:45"", ""s0"": ""p17:00"", ""s1"": ""15:00"", ""z"": ""N""}",design,2829,-2.834,-0.0645,0.5232,-12.32,0.0,-0.0,H3 last-hour (fixed) | d5 net -2.68p -6.1%/y
+2026-12-18,h4 EUR_USD,"{""e"": ""13:00"", ""s"": ""08:00"", ""side"": -1, ""volk"": 60, ""z"": ""L""}",design,1378,0.03,-0.0023,0.165,-0.15,0.55,1.02,H5 volatility filter: ADR20 >= volk x (spread at signal + slippage) | d5 net +0.13p -0.1%/y
+2026-12-18,h2 EUR_USD,"{""ex"": ""12:00"", ""fade"": 1, ""volk"": 60}",design,1209,0.422,-0.0011,0.245,0.01,0.4,1.26,H5 volatility filter: ADR20 >= volk x (spread at signal + slippage) | d5 net +0.30p -0.2%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""12:00"", ""fade"": 1, ""volk"": 60}",design,544,3.077,0.0124,0.2093,1.08,0.45,2.19,H5 volatility filter: ADR20 >= volk x (spread at signal + slippage) | d5 net +2.98p +1.3%/y
+2026-12-18,h4 EUR_USD,"{""e"": ""13:00"", ""s"": ""08:00"", ""side"": -1, ""volk"": 80, ""z"": ""L""}",design,725,0.295,0.0012,0.0918,0.19,0.71,1.21,H5 volatility filter: ADR20 >= volk x (spread at signal + slippage) | d5 net +0.40p +0.2%/y
+2026-12-18,h2 EUR_USD,"{""ex"": ""12:00"", ""fade"": 1, ""volk"": 80}",design,626,1.192,0.0043,0.1547,0.44,0.62,1.79,H5 volatility filter: ADR20 >= volk x (spread at signal + slippage) | d5 net +0.99p +0.3%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""12:00"", ""fade"": 1, ""volk"": 80}",design,38,4.375,0.0012,0.0444,0.42,0.4,2.53,H5 volatility filter: ADR20 >= volk x (spread at signal + slippage) | d5 net +5.55p +0.2%/y
+2026-12-18,h1 EUR_CHF,"{""k"": 0.0}",design,1916,-2.691,-0.1075,0.7164,-15.44,0.0,-1.05,pre-registered design run | d5 net -2.69p -10.8%/y
+2026-12-18,h1 EUR_CHF,"{""k"": 0.25}",design,1280,-2.685,-0.0684,0.5472,-10.86,0.0,-0.87,pre-registered design run | d5 net -2.63p -6.7%/y
+2026-12-18,h4 EUR_USD,"{""e"": ""12:30"", ""s"": ""10:59"", ""side"": -1, ""z"": ""L""}",design,2836,-0.434,-0.019,0.2322,-2.34,0.27,0.7,"H10 euro midday, market | d5 net -0.33p -1.7%/y"
+2026-12-18,h4 EUR_USD,"{""e"": ""12:30"", ""lexp"": 30, ""lim"": 0.5, ""s"": ""10:45"", ""side"": -1, ""z"": ""L""}",design,2360,-0.63,-0.0201,0.234,-2.62,0.27,0.24,"H10 euro midday, passive limit at mid+0.5p | d5 net -0.57p -2.0%/y"
+2026-12-18,h3 USD_JPY,"{""ex"": ""15:30"", ""s0"": ""00:00"", ""s1"": ""10:00"", ""z"": ""L""}",design,2837,-0.711,-0.0219,0.2643,-1.12,0.36,0.56,pre-registered design run | d5 net -0.74p -2.3%/y
+2026-12-18,h3 USD_JPY,"{""ex"": ""16:30"", ""s0"": ""03:00"", ""s1"": ""10:30"", ""z"": ""N""}",design,2837,-2.406,-0.0789,0.5998,-5.48,0.09,-0.24,pre-registered design run | d5 net -2.38p -7.9%/y
+2026-12-18,h4 USD_JPY,"{""e"": ""15:00"", ""s"": ""09:00"", ""side"": 1, ""z"": ""T""}",design,2836,-3.086,-0.0978,0.6779,-6.25,0.0,-0.86,pre-registered design run (JPY home hours; overlaps the Tokyo fix) | d5 net -2.87p -9.0%/y
+2026-12-18,h4 USD_JPY,"{""e"": ""16:30"", ""s"": ""12:00"", ""side"": -1, ""z"": ""N""}",design,2837,-3.125,-0.1089,0.7195,-9.77,0.0,-0.62,pre-registered design run (USD home hours afternoon) | d5 net -3.15p -11.0%/y
+2026-12-18,h4 EUR_USD,"{""e"": ""13:00"", ""s"": ""08:00"", ""side"": -1, ""z"": ""L""}",valid,763,-0.692,-0.0269,0.0939,-0.83,0.0,0.6,VALIDATION check of a nearest miss (failed design) | d5 net -0.43p -2.1%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""12:00"", ""fade"": 1, ""volk"": 60}",valid,113,2.428,-0.0013,0.0458,-0.06,0.33,2.03,VALIDATION check of a nearest miss (failed design) | d5 net +3.87p +0.5%/y
+2026-12-18,h4 AUD_USD,"{""e"": ""16:00"", ""s"": ""10:00"", ""side"": -1, ""z"": ""S""}",design,2836,-3.201,-0.1138,0.7424,-7.45,0.09,-0.54,pre-registered design run (AUD home hours: short) | d5 net -2.53p -9.3%/y
+2026-12-18,h4 AUD_USD,"{""e"": ""07:30"", ""s"": ""04:00"", ""side"": 1, ""z"": ""L""}",design,2836,-1.116,-0.0435,0.3955,-4.35,0.09,0.38,pre-registered design run (outside home hours: long; map hour 6 London t=4.0) | d5 net -1.07p -4.3%/y
+2026-12-18,h3 AUD_USD,"{""ex"": ""15:30"", ""s0"": ""00:00"", ""s1"": ""10:00"", ""z"": ""L""}",design,2837,-2.071,-0.0623,0.5119,-3.83,0.09,-0.14,pre-registered design run | d5 net -1.98p -6.1%/y
+2026-12-18,h2 GBP_USD,"{""ex"": ""12:00"", ""fade"": 1, ""volk"": 60}",hold,17,5.197,0.0042,0.0308,0.5,0.5,4.71,"HOLDOUT, single run, nearest miss | d5 net +3.76p +0.2%/y"

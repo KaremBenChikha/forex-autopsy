@@ -1,0 +1,29 @@
+gotobi days with S5 data: 1140 years [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+short_off    {'delay_s': 5, 'off_s': -60}                                 n=1140/1140 net +0.35p (gross +2.21, cost 1.86) t=+1.12 win 51% 71/yr +0.6%/yr DD 8.9% yrs+ 56% BE 1.19x ex5% -0.96
+short_off    {'delay_s': 5, 'off_s': -30}                                 n=1140/1140 net +0.54p (gross +2.41, cost 1.87) t=+1.76 win 52% 71/yr +0.9%/yr DD 7.1% yrs+ 56% BE 1.29x ex5% -0.74
+short_off    {'delay_s': 5, 'off_s': -10}                                 n=1140/1140 net +0.57p (gross +2.46, cost 1.89) t=+1.88 win 51% 71/yr +1.0%/yr DD 8.5% yrs+ 56% BE 1.30x ex5% -0.69
+short_off    {'delay_s': 5, 'off_s': 0}                                   n=1140/1140 net +0.21p (gross +2.11, cost 1.90) t=+0.70 win 50% 71/yr +0.4%/yr DD 9.5% yrs+ 62% BE 1.11x ex5% -1.06
+short_off    {'delay_s': 5, 'off_s': 10}                                  n=1140/1140 net +0.19p (gross +2.06, cost 1.88) t=+0.63 win 49% 71/yr +0.3%/yr DD 10.0% yrs+ 62% BE 1.10x ex5% -1.10
+short_off    {'delay_s': 5, 'off_s': 30}                                  n=1140/1140 net +0.16p (gross +2.03, cost 1.87) t=+0.53 win 49% 71/yr +0.3%/yr DD 10.0% yrs+ 62% BE 1.08x ex5% -1.11
+short_off    {'delay_s': 5, 'off_s': 60}                                  n=1140/1140 net +0.22p (gross +2.08, cost 1.86) t=+0.75 win 49% 71/yr +0.4%/yr DD 8.8% yrs+ 56% BE 1.12x ex5% -1.04
+short_off    {'delay_s': 5, 'off_s': 120}                                 n=1140/1140 net +0.01p (gross +1.86, cost 1.86) t=+0.02 win 49% 71/yr -0.0%/yr DD 11.2% yrs+ 50% BE 1.00x ex5% -1.20
+short_off    {'delay_s': 15, 'off_s': 0}                                  n=1140/1140 net +0.18p (gross +2.05, cost 1.87) t=+0.59 win 49% 71/yr +0.3%/yr DD 10.0% yrs+ 62% BE 1.09x ex5% -1.12
+short_off    {'delay_s': 60, 'off_s': 0}                                  n=1140/1140 net +0.23p (gross +2.09, cost 1.86) t=+0.78 win 49% 71/yr +0.4%/yr DD 9.5% yrs+ 50% BE 1.12x ex5% -1.05
+short_exit   {'delay_s': 5, 'exit_hm': (10, 0)}                           n=1140/1140 net -1.05p (gross +0.85, cost 1.91) t=-7.61 win 36% 71/yr -1.9%/yr DD 26.0% yrs+ 6% BE 0.45x ex5% -1.66
+short_exit   {'delay_s': 5, 'exit_hm': (10, 10)}                          n=1140/1140 net -0.12p (gross +1.79, cost 1.90) t=-0.53 win 47% 71/yr -0.2%/yr DD 7.0% yrs+ 44% BE 0.94x ex5% -1.02
+short_exit   {'delay_s': 5, 'exit_hm': (10, 40)}                          n=1139/1140 net +0.08p (gross +1.98, cost 1.90) t=+0.26 win 49% 71/yr +0.1%/yr DD 12.2% yrs+ 56% BE 1.04x ex5% -1.28
+short_stop   {'delay_s': 5, 'stop': 10}                                   n=1140/1140 net -0.10p (gross +1.80, cost 1.90) t=-0.39 win 46% 71/yr -0.1%/yr DD 11.5% yrs+ 38% BE 0.94x ex5% -1.36
+short_stop   {'delay_s': 5, 'stop': 40}                                   n=1140/1140 net +0.24p (gross +2.14, cost 1.90) t=+0.77 win 50% 71/yr +0.2%/yr DD 4.9% yrs+ 56% BE 1.13x ex5% -1.04
+short_limit  {'place_hm': (9, 50), 'k': 0.5, 'expire_hm': (9, 57)}        n=997/1140 net -0.71p (gross +0.31, cost 1.02) t=-1.96 win 47% 62/yr -1.1%/yr DD 21.6% yrs+ 25% BE 0.30x ex5% -2.14
+short_limit  {'place_hm': (9, 50), 'k': 1, 'expire_hm': (9, 57)}          n=910/1140 net -0.66p (gross +0.36, cost 1.02) t=-1.73 win 48% 57/yr -1.0%/yr DD 19.2% yrs+ 25% BE 0.35x ex5% -2.10
+short_limit  {'place_hm': (9, 50), 'k': 2, 'expire_hm': (9, 57)}          n=732/1140 net -0.67p (gross +0.36, cost 1.04) t=-1.57 win 48% 46/yr -0.8%/yr DD 16.8% yrs+ 31% BE 0.35x ex5% -2.12
+short_limit  {'place_hm': (9, 50), 'k': 3, 'expire_hm': (9, 57)}          n=567/1140 net -1.05p (gross +0.01, cost 1.06) t=-2.09 win 46% 35/yr -0.9%/yr DD 17.2% yrs+ 38% BE 0.01x ex5% -2.52
+short_limit  {'place_hm': (9, 54), 'k': 0.5, 'expire_hm': (9, 57)}        n=887/1140 net -0.39p (gross +0.65, cost 1.04) t=-1.07 win 48% 55/yr -0.6%/yr DD 15.7% yrs+ 44% BE 0.63x ex5% -1.71
+short_limit  {'place_hm': (9, 54), 'k': 1, 'expire_hm': (9, 57)}          n=728/1140 net -0.71p (gross +0.34, cost 1.04) t=-1.77 win 47% 46/yr -0.8%/yr DD 15.7% yrs+ 38% BE 0.32x ex5% -2.01
+short_limit  {'place_hm': (9, 54), 'k': 2, 'expire_hm': (9, 57)}          n=512/1140 net -1.13p (gross -0.07, cost 1.06) t=-2.31 win 46% 32/yr -0.9%/yr DD 14.6% yrs+ 31% BE -0.07x ex5% -2.52
+short_limit  {'place_hm': (9, 54), 'k': 3, 'expire_hm': (9, 57)}          n=347/1140 net -0.96p (gross +0.13, cost 1.10) t=-1.54 win 46% 22/yr -0.5%/yr DD 10.1% yrs+ 31% BE 0.12x ex5% -2.43
+short_limit  {'place_hm': (9, 54), 'k': 1, 'expire_hm': (10, 5)}          n=840/1140 net -0.65p (gross +0.39, cost 1.04) t=-1.80 win 48% 53/yr -0.9%/yr DD 16.1% yrs+ 38% BE 0.37x ex5% -1.91
+long_pre     {'start_hm': (9, 0), 'exit_hm': (9, 54)}                     n=1140/1140 net -0.39p (gross +1.57, cost 1.96) t=-1.06 win 49% 71/yr -0.7%/yr DD 19.2% yrs+ 44% BE 0.80x ex5% -1.87
+long_pre     {'start_hm': (9, 20), 'exit_hm': (9, 54)}                    n=1140/1140 net -0.58p (gross +1.32, cost 1.90) t=-2.10 win 50% 71/yr -1.1%/yr DD 17.3% yrs+ 44% BE 0.69x ex5% -1.71
+long_pre     {'start_hm': (9, 40), 'exit_hm': (9, 54)}                    n=1140/1140 net -0.82p (gross +1.07, cost 1.89) t=-4.03 win 46% 71/yr -1.5%/yr DD 21.2% yrs+ 25% BE 0.57x ex5% -1.68
+long_pre     {'start_hm': (9, 0), 'exit_hm': (9, 50)}                     n=1140/1140 net -1.04p (gross +0.92, cost 1.95) t=-3.04 win 47% 71/yr -1.9%/yr DD 28.1% yrs+ 25% BE 0.47x ex5% -2.45

@@ -1,0 +1,106 @@
+{
+ "breakeven_on": {
+  "euro_short": 1.5768920898437502,
+  "yen_short": 2.1105102539062495
+ },
+ "breakeven_off": {
+  "euro_short": 1.5783325195312503,
+  "yen_short": 2.20152587890625
+ },
+ "bootstrap": [
+  {
+   "block": "W",
+   "n": 20000,
+   "p_loss": 0.3484,
+   "ann_p5": -1058.9849510771596,
+   "ann_median": 325.62773433206803,
+   "dd_p95": 1610.9586689169107,
+   "dd_median": 786.9423259051655
+  },
+  {
+   "block": "M",
+   "n": 20000,
+   "p_loss": 0.36835,
+   "ann_p5": -1162.3562661839005,
+   "ann_median": 302.1815037200995,
+   "dd_p95": 1684.8610494640634,
+   "dd_median": 810.3765876396619
+  },
+  {
+   "block": "W",
+   "n": 20000,
+   "p_loss": 0.3546,
+   "ann_p5": -364.1441256867649,
+   "ann_median": 107.12508738383167,
+   "dd_p95": 540.0606493640743,
+   "dd_median": 262.9453123070343
+  }
+ ],
+ "rules": [
+  {
+   "rule": "euro_short: (1) net edge >= 0.8 pip OOS",
+   "ok": false,
+   "value": "+0.49 pips"
+  },
+  {
+   "rule": "euro_short: (2a) net edge > 0 excl. 2022",
+   "ok": false,
+   "value": "-0.33 pips"
+  },
+  {
+   "rule": "euro_short: (2b) net edge > 0 for 2023 onward",
+   "ok": false,
+   "value": "-0.95 pips"
+  },
+  {
+   "rule": "euro_short: (3) 90% CI lower bound > 0",
+   "ok": false,
+   "value": "-0.62 pips (bootstrap)"
+  },
+  {
+   "rule": "euro_short: (4) break-even >= 1.5x base cost (1.80)",
+   "ok": false,
+   "value": "1.58 pips (1.31x)"
+  },
+  {
+   "rule": "yen_short: (1) net edge >= 0.8 pip OOS",
+   "ok": false,
+   "value": "+0.50 pips"
+  },
+  {
+   "rule": "yen_short: (2a) net edge > 0 excl. 2022",
+   "ok": false,
+   "value": "-0.27 pips"
+  },
+  {
+   "rule": "yen_short: (2b) net edge > 0 for 2023 onward",
+   "ok": false,
+   "value": "-0.16 pips"
+  },
+  {
+   "rule": "yen_short: (3) 90% CI lower bound > 0",
+   "ok": false,
+   "value": "-0.63 pips (bootstrap)"
+  },
+  {
+   "rule": "yen_short: (4) break-even >= 1.5x base cost (2.55)",
+   "ok": false,
+   "value": "2.11 pips (1.24x)"
+  },
+  {
+   "rule": "portfolio: max DD at 0.3 lot < $1,500 (15%)",
+   "ok": false,
+   "value": "$3,189 (31.9% of $10,000)"
+  },
+  {
+   "rule": "portfolio: bootstrap P(losing year) < 30% (weekly blocks)",
+   "ok": false,
+   "value": "34.8% (monthly blocks 36.8%)"
+  }
+ ],
+ "leg_go": {
+  "euro_short": false,
+  "yen_short": false
+ },
+ "portfolio_go": false
+}

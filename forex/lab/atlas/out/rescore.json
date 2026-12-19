@@ -1,0 +1,742 @@
+{
+ "Q|yen_short|0": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+2.21"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+1.59"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+2.08"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   true,
+   "+0.99"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "4.11 vs 1.90 (2.2x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,135"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   true,
+   "22%"
+  ]
+ ],
+ "Q|euro_short|0": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.76"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.17"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-0.96"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.48"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.42 vs 1.66 (1.5x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,135"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   true,
+   "22%"
+  ]
+ ],
+ "Q|yen_short|5": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+1.50"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+0.90"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+1.34"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   true,
+   "+0.33"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "3.42 vs 1.91 (1.8x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,607"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "32%"
+  ]
+ ],
+ "Q|euro_short|5": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.42"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.46"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.27"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.82"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.09 vs 1.67 (1.3x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,607"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "32%"
+  ]
+ ],
+ "Q|yen_short|15": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+1.20"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+0.53"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+0.81"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   true,
+   "+0.04"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "3.08 vs 1.87 (1.6x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,712"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "33%"
+  ]
+ ],
+ "Q|euro_short|15": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.45"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.44"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.26"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.74"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.10 vs 1.65 (1.3x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,712"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "33%"
+  ]
+ ],
+ "Q|yen_short|30": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.66"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.02"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+0.14"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.45"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.53 vs 1.87 (1.4x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,860"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "37%"
+  ]
+ ],
+ "Q|euro_short|30": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.42"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.52"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.37"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.77"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.06 vs 1.64 (1.3x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,860"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "37%"
+  ]
+ ],
+ "Q|yen_short|60": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.32"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.41"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-0.39"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.77"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.18 vs 1.86 (1.2x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$3,156"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "42%"
+  ]
+ ],
+ "Q|euro_short|60": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.24"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.70"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.60"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-1.01"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "1.89 vs 1.65 (1.1x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$3,156"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "42%"
+  ]
+ ],
+ "R|yen_short|0": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+2.31"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+1.69"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+2.18"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   true,
+   "+1.11"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "4.11 vs 1.80 (2.3x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,066"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   true,
+   "20%"
+  ]
+ ],
+ "R|euro_short|0": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+0.89"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.04"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-0.83"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.35"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "2.36 vs 1.46 (1.6x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,066"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   true,
+   "20%"
+  ]
+ ],
+ "R|yen_short|5": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+1.60"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+1.00"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+1.44"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   true,
+   "+0.43"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "3.42 vs 1.81 (1.9x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,543"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   true,
+   "28%"
+  ]
+ ],
+ "R|euro_short|5": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.55"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.33"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.14"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.65"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.02 vs 1.47 (1.4x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,543"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   true,
+   "28%"
+  ]
+ ],
+ "R|yen_short|15": [
+  [
+   "(1) edge >= 0.8 pip",
+   true,
+   "+1.30"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+0.63"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+0.91"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   true,
+   "+0.18"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   true,
+   "3.08 vs 1.77 (1.7x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,649"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "31%"
+  ]
+ ],
+ "R|euro_short|15": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.52"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.40"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.28"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.68"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "1.97 vs 1.46 (1.4x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,649"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "31%"
+  ]
+ ],
+ "R|yen_short|30": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.76"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   true,
+   "+0.08"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   true,
+   "+0.24"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.39"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.53 vs 1.77 (1.4x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,908"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "35%"
+  ]
+ ],
+ "R|euro_short|30": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.45"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.53"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.46"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.74"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "1.90 vs 1.44 (1.3x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$2,908"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "35%"
+  ]
+ ],
+ "R|yen_short|60": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.42"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.31"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-0.29"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.69"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "2.18 vs 1.76 (1.2x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$3,400"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "44%"
+  ]
+ ],
+ "R|euro_short|60": [
+  [
+   "(1) edge >= 0.8 pip",
+   false,
+   "+0.27"
+  ],
+  [
+   "(2a) > 0 excl. 2022",
+   false,
+   "-0.71"
+  ],
+  [
+   "(2b) > 0 from 2023",
+   false,
+   "-1.69"
+  ],
+  [
+   "(3) CI90 lower > 0",
+   false,
+   "-0.97"
+  ],
+  [
+   "(4) break-even >= 1.5x cost",
+   false,
+   "1.72 vs 1.45 (1.2x)"
+  ],
+  [
+   "portfolio max DD < $1,500 @0.3 lot",
+   false,
+   "$3,400"
+  ],
+  [
+   "portfolio P(losing year) < 30%",
+   false,
+   "44%"
+  ]
+ ]
+}

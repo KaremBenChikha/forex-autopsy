@@ -1,0 +1,9 @@
+BASELINE CHECK (author settings, unseen 2021-01-01 to 2026-11-13)
+trades: engine 2011  judge 2011  matched 2011  engine-only 0  judge-only 0
+fill prices: max abs difference on matched trades 2.84217e-14  (0 = identical)
+stops: engine 1  judge 1
+per leg count engine / judge: yen_buy 138/138, yen_short 395/395, euro_short 1478/1478
+end value: engine $63,577  judge $63,577
+CAGR: engine +37.1%  judge +37.1%   (equity is marked at trade close, the judge daily; same trades)
+max DD (closed trades): engine 22.1%  judge 21.5% (daily, intraday open P&L)
+net USD per leg engine / judge: yen_buy -5,571/-5,571, yen_short 24,868/24,867, euro_short 34,281/34,281

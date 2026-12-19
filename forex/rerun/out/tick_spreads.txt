@@ -1,0 +1,16 @@
+Dukascopy tick hours used: 47 files, 47 distinct days (random sample of 2021-01 to 2026-11)
+
+Quoted spread in pips at the exact moment (last tick at or before it), and 1 minute later:
+| Moment | n | median | mean | 90th pct | max | median 1 min late |
+|---|---|---|---|---|---|---|
+| euro_short entry (09:00 London) | 9 | 0.30 | 0.36 | 0.50 | 0.50 | 0.30 |
+| euro_short exit (13:00 London) | 9 | 0.20 | 0.21 | 0.32 | 0.40 | 0.20 |
+| yen_short entry (00:55 UTC, Tokyo fix) | 19 | 0.60 | 0.64 | 1.00 | 1.80 | 0.50 |
+| yen_short exit (01:30 UTC) | 10 | 0.55 | 0.92 | 1.17 | 4.50 | 0.60 |
+
+Tokyo fix, settlement days (n=19): mid-price drop after 00:55:00 UTC, in pips (what a short gives up by entering late; + = price already fell):
+| Seconds late | 1 | 5 | 15 | 30 | 60 |
+|---|---|---|---|---|---|
+| mean | -0.18 | +0.39 | +1.03 | +1.94 | +2.92 |
+| median | +0.05 | +0.40 | +0.75 | +2.05 | +1.50 |
+Max quoted spread within 00:54:00-00:56:00: median 0.90, 90th pct 1.50 pips

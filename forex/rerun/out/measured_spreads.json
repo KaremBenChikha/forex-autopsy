@@ -1,0 +1,14 @@
+{
+ "euro_short": {
+  "exit_spread_median": 0.20000000000131024,
+  "exit_spread_mean": 0.21111111111126057,
+  "exit_spread_p90": 0.31999999999987594,
+  "n": 9
+ },
+ "yen_short": {
+  "exit_spread_median": 0.549999999999784,
+  "exit_spread_mean": 0.9199999999999875,
+  "exit_spread_p90": 1.1700000000010378,
+  "n": 10
+ }
+}

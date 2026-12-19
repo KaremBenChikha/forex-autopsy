@@ -1,0 +1,3 @@
+PASS  future-bar check, data cut at 2015-11-03, 2017-10-26, 2019-10-19: 7110 orders in the full run
+PASS  late-start check, new account on 2016-12-13: 1620 trades (the full run has 1620 after that date)
+PASS  (87 s)
