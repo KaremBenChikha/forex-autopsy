@@ -136,8 +136,8 @@ gross return.
 
 ## Other contestants (ChatGPT, Gemini, Grok)
 
-> **Placeholder.** An audit of the other three contest strategies is in progress and will be added here
-> (`forex/OTHERS.md` and `forex/others/`). Until then, see the claims table in `forex/docs/claims.md`.
+Audit of the ChatGPT, Gemini and Grok entries: in progress, results will be added here. Until then, their claimed
+results are summarised in `forex/docs/claims.md`.
 
 ## Repo layout
 
