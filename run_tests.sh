@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 export PYTHONDONTWRITEBYTECODE=1
 PY=${PYTHON:-python}
 fail=0
-for d in forex/audit forex/rerun forex/lab/common forex/lab/atlas forex/lab/searchA forex/lab/searchB forex/lab/searchC \
+for d in forex/audit forex/rerun forex/others forex/lab/common forex/lab/atlas forex/lab/searchA forex/lab/searchB forex/lab/searchC \
          forex/demo-logger equity/etf equity/stocks; do
   printf '%-22s ' "$d"
   if out=$(cd "$d" && "$PY" -m pytest -q -p no:cacheprovider tests 2>&1); then echo "$out" | tail -1

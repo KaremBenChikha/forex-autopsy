@@ -12,6 +12,7 @@ Every dataset can be downloaded again with the scripts below. All target folders
 | OANDA v20 bid/ask candles (M1, S5, H1, D) | `forex/lab/*` | `forex/lab/common/oanda_data.py` (cached per month), called by `forex/lab/atlas/download_m1.py`, `fetch_s5.py`, `forex/lab/searchA/fetch.py`, `fetch_daily.py`, `forex/lab/searchB/fetch_daily.py`, `forex/lab/searchC/fetch.py` | `forex/lab/data/oanda/` |
 | OANDA instrument list with financing rates | `forex/lab/searchB` | `cd forex/lab/searchB && python instruments.py` | `forex/lab/searchB/instruments.json` |
 | FRED 3-month interbank rates | `forex/lab/searchB` | `python forex/lab/searchB/fetch_rates.py` | `forex/lab/searchB/data/rates/` |
+| Index CFD, gold and FX candles for the other three entries (OANDA), QQQ daily (Yahoo chart endpoint) | `forex/others` | `python forex/others/fetch.py daily`, `python forex/others/fetch.py <INSTRUMENT> M1 2020-12-01`; QQQ: save `https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=946684800&period2=1798761600&interval=1d` as `forex/raw/qqq/qqq_yahoo.json`; then `python forex/others/build_data.py` and `python forex/others/build_data.py m5` | `forex/others/cache/`, `forex/lab/data/oanda/`, `forex/others/data*/` |
 | Yahoo Finance daily prices and FRED series | `equity/etf`, `equity/stocks` | `python equity/etf/src/fetch.py`, `python equity/stocks/src/fetch.py` | `equity/data/` |
 
 ## OANDA access

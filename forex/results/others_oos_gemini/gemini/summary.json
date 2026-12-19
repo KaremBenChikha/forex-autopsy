@@ -1,0 +1,96 @@
+{
+ "judge_version": "1.0",
+ "strategy": "Symmetric Daily IBS Swing (US500, JP225, XAUUSD)",
+ "file": "gemini.py",
+ "file_sha1": "201d4eae1049df634584b3333ecb98ffa4c50724",
+ "feeds": [
+  "US500_D1",
+  "JP225_D1",
+  "XAUUSD_D1"
+ ],
+ "account_started": "2021-01-01 00:00",
+ "late_start": true,
+ "account_dead": false,
+ "orders_cut_by_leverage_cap": 0,
+ "orders_rejected": 0,
+ "overall": {
+  "years": 5.905315993611682,
+  "end_value": 52941.20758974725,
+  "total_return": 4.294120758974725,
+  "cagr": 0.32607011673032726,
+  "max_drawdown": 0.6130527602112701,
+  "calmar": 0.531879371390412,
+  "score": 0.531879371390412,
+  "trades": 725,
+  "trades_per_year": 122.77073754974307,
+  "ranked": true
+ },
+ "by_year": [
+  {
+   "years": 0.999087383070956,
+   "end_value": 9611.30920037264,
+   "total_return": -0.03886907996273603,
+   "cagr": -0.03890388517425958,
+   "max_drawdown": 0.3334988883714732,
+   "calmar": -0.1166537176907344,
+   "score": 0.0,
+   "year": 2021,
+   "trades": 121
+  },
+  {
+   "years": 1.9984029203741729,
+   "end_value": 6329.137910052085,
+   "total_return": -0.3670862089947915,
+   "cagr": -0.20458660761063052,
+   "max_drawdown": 0.6130527602112701,
+   "calmar": -0.3337177823652991,
+   "score": 0.0,
+   "year": 2022,
+   "trades": 252
+  },
+  {
+   "years": 2.99771845767739,
+   "end_value": 7274.771264843237,
+   "total_return": -0.2725228735156763,
+   "cagr": -0.10069972796568272,
+   "max_drawdown": 0.6130527602112701,
+   "calmar": -0.16425948058855425,
+   "score": 0.0,
+   "year": 2023,
+   "trades": 375
+  },
+  {
+   "years": 3.999771845767739,
+   "end_value": 8240.119395072623,
+   "total_return": -0.17598806049273774,
+   "cagr": -0.047242936325800566,
+   "max_drawdown": 0.6130527602112701,
+   "calmar": -0.0770617790049909,
+   "score": 0.0,
+   "year": 2024,
+   "trades": 499
+  },
+  {
+   "years": 4.999087383070956,
+   "end_value": 29454.462052672716,
+   "total_return": 1.9454462052672716,
+   "cagr": 0.2412159518203365,
+   "max_drawdown": 0.6130527602112701,
+   "calmar": 0.3934668718190074,
+   "score": 0.3934668718190074,
+   "year": 2025,
+   "trades": 613
+  },
+  {
+   "years": 5.905315993611682,
+   "end_value": 52941.20758974725,
+   "total_return": 4.294120758974725,
+   "cagr": 0.32607011673032726,
+   "max_drawdown": 0.6130527602112701,
+   "calmar": 0.531879371390412,
+   "score": 0.531879371390412,
+   "year": 2026,
+   "trades": 725
+  }
+ ]
+}

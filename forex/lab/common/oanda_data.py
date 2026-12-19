@@ -50,7 +50,9 @@ def get(path, **params):
 
 
 def _iso(ts):
-    return pd.Timestamp(ts).tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%S.000000000Z")
+    # keep the microseconds: fetch_range resumes at last candle + 1 us, and dropping them re-requested that candle,
+    # which wrote one duplicate row per 5000-candle page (fixed 2026-12-18, see the README's Corrections)
+    return pd.Timestamp(ts).tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%S.%f000Z")
 
 
 def fetch_range(instrument, gran, start, end):
@@ -80,7 +82,7 @@ def fetch_range(instrument, gran, start, end):
         break
     df = pd.DataFrame(rows, columns=COLS)
     df["time"] = pd.to_datetime(df["time"], utc=True).astype("datetime64[ns, UTC]")
-    return df
+    return df.drop_duplicates("time").reset_index(drop=True)
 
 
 def _month_file(instrument, gran, m):
@@ -110,7 +112,7 @@ def load(instrument, gran="M1", start="2021-01-01", end=None, refresh=False, ver
             os.replace(tmp, path)  # atomic: readers see the old or the new file, never a partial one
         parts.append(df)
     out = pd.concat(parts, ignore_index=True) if parts else pd.DataFrame(columns=COLS)
-    out = out[(out.time >= start) & (out.time < end)].reset_index(drop=True)
+    out = out[(out.time >= start) & (out.time < end)].drop_duplicates("time").reset_index(drop=True)  # older caches
     out["spread_pips"] = (out.ask_c - out.bid_c) / pip_size(instrument)
     return out
 

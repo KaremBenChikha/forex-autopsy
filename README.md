@@ -136,8 +136,25 @@ gross return.
 
 ## Other contestants (ChatGPT, Gemini, Grok)
 
-Audit of the ChatGPT, Gemini and Grok entries: in progress, results will be added here. Until then, their claimed
-results are summarised in `forex/docs/claims.md`.
+The other three entries are not forex strategies at all. ChatGPT trades S&P 500 and DAX index CFDs intraday, Gemini
+buys daily dips in S&P 500 and Nikkei CFDs plus strength in gold, and Grok holds the Nasdaq 100 (QQQ) when it is above
+its 50, 150 and 200-day averages. We audited them the same way: reproduce with the author's unmodified judge, check for
+look-ahead (none found), then rerun at 1x notional with fills one minute late, OANDA's measured spreads for those
+instruments, and OANDA's overnight financing. Out of sample 2021 to November 2026, $10,000 account
+(full write-up: `forex/OTHERS.md`).
+
+| Strategy | Claimed %/yr | Reproduced %/yr | Realistic %/yr (1x) | Max DD (realistic, % of $10,000) | Verdict |
+| --- | --- | --- | --- | --- | --- |
+| Claude: EUR/USD + USD/JPY by the clock | +34.7% | +37.1% | +1.1% | 10.6% | Costs eat the edge; negative outside 2022 |
+| ChatGPT: S&P 500 + DAX opening-range breakout | +13.0% | +14.7% | +2.6% | 5.7% | Survives the spread, but the edge (+2.5 bp a trade) is too small to tell from zero; the claim needs 8x to 20x leverage |
+| Gemini: buy the dip on S&P 500 + Nikkei, buy strength on gold | +43.9% | +32.6% | +12.8% | 55.3% | Survives costs, fails on risk: 2021-2022 lose money, 2025 is 74% of the profit, a quarter of the return goes on another data feed |
+| Grok: QQQ above its 50/150/200-day averages | +13.2% | +13.2% (exact) | +9.0% | 18.1% | Survives costs, but it is not a trading edge: it is holding the Nasdaq with a trend filter (index return, less than half the drawdown); CFD financing takes about 5%/yr |
+
+None of the three is killed by spreads: index and gold spreads are small next to their moves. Each fails on edge or
+risk instead. ChatGPT's edge is statistically indistinguishable from zero, Gemini's return rests on two volatile years
+with a 55% drawdown at 1x, and Grok's result is the Nasdaq's own return with less drawdown, which is a reasonable
+way to hold an index but not something a trading bot adds. All three are NO-GO under the same rules as Claude's.
+These are audits of the contest entries, not new ideas, so they are not counted in the 536.
 
 ## Repo layout
 
@@ -145,6 +162,7 @@ results are summarised in `forex/docs/claims.md`.
 | --- | --- |
 | `forex/REPORT.md` | Audit of Claude's contest strategy: reproduction, look-ahead check, cost and timing sensitivity |
 | `forex/RERUN.md` | Rerun under a real retail configuration, with the 12 go/no-go rules |
+| `forex/OTHERS.md`, `forex/others/` | Audit and realistic rerun of the ChatGPT, Gemini and Grok entries |
 | `forex/fetch_original.sh` | Fetches the original contest repo at the audited commit into `forex/repo/` (not vendored) |
 | `forex/audit/` | Data pipeline (HistData, clock fix), judge runner, cost sweep, edge scan, risk bootstrap |
 | `forex/rerun/` | Trade-level engine checked against the judge, fill delay, cost grid, tick spreads, report builder |
@@ -186,6 +204,15 @@ code that could be checked: that is rarer than it should be.
 Data: HistData.com, Dukascopy, OANDA (practice API), Yahoo Finance, FRED. None of it is redistributed here.
 
 The research and code in this repo were produced with AI coding agents (Claude) under human direction.
+
+## Corrections
+
+- 2026-12-18: the shared OANDA candle loader (`forex/lab/common/oanda_data.py`) wrote one duplicate candle per
+  5,000-candle page (about 400 identical rows per instrument in 2.2M one-minute candles). Fixed, with regression tests.
+  Checked against the published numbers: the searchA, searchB and searchC loaders already dropped duplicates, and
+  the atlas rescore fills and markup are identical with or without them, so no verdict and no number in ATLAS.md
+  changes. The detailed tables in `forex/lab/atlas/out/` were regenerated without duplicates: 160 of 13,800 cells
+  moved by at most 0.1 pip, and the candle counts drop by about 400 per pair.
 
 ## Licence
 

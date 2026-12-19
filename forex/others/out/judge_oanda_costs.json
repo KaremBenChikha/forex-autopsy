@@ -1,0 +1,56 @@
+{
+ "chatgpt": {
+  "judge_oanda_costs": {
+   "years": 5.905201916495551,
+   "end_value": 16863.58183513977,
+   "total_return": 0.6863581835139769,
+   "cagr": 0.0925270210901985,
+   "max_drawdown": 0.4352215482398372,
+   "calmar": 0.21259751835451332,
+   "score": 0.21259751835451332,
+   "trades": 621,
+   "trades_per_year": 105.16151840046362,
+   "ranked": true
+  },
+  "author_size_x_median": 8.34166629408307,
+  "author_size_x_max": 20.30000759749222,
+  "trades_over_oanda_margin": 413,
+  "trades": 621
+ },
+ "gemini": {
+  "judge_oanda_costs": {
+   "years": 5.905315993611682,
+   "end_value": 28161.08264720968,
+   "total_return": 1.816108264720968,
+   "cagr": 0.1916347173832491,
+   "max_drawdown": 0.6842045783948774,
+   "calmar": 0.280083944823664,
+   "score": 0.280083944823664,
+   "trades": 725,
+   "trades_per_year": 122.77073754974307,
+   "ranked": true
+  },
+  "author_size_x_median": 2.15087641787826,
+  "author_size_x_max": 5.190522445191712,
+  "trades_over_oanda_margin": 0,
+  "trades": 725
+ },
+ "grok": {
+  "judge_oanda_costs": {
+   "years": 5.905315993611682,
+   "end_value": 15558.03411067633,
+   "total_return": 0.5558034110676331,
+   "cagr": 0.07771867948618927,
+   "max_drawdown": 0.16621331384329716,
+   "calmar": 0.4675839599676173,
+   "score": 0.4675839599676173,
+   "trades": 130,
+   "trades_per_year": 22.014063284781518,
+   "ranked": true
+  },
+  "author_size_x_median": 0.6679098802988575,
+  "author_size_x_max": 1.0070168534159727,
+  "trades_over_oanda_margin": 0,
+  "trades": 130
+ }
+}

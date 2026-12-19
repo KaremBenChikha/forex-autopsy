@@ -9,6 +9,7 @@ trades under a real retail configuration, judged by 12 rules fixed before the ru
 | `audit/` | Data pipeline and the audit runs on the author's unmodified judge |
 | `rerun/` | Our trade-level engine, validated against the judge, for retail costs and fill delay |
 | `results/` | Summaries of the audit runs |
+| `others/`, `OTHERS.md` | Audit of the ChatGPT, Gemini and Grok entries |
 | `lab/` | Measured OANDA costs (`atlas`) and three searches for any retail-tradeable FX edge (`searchA`, `B`, `C`) |
 | `demo-logger/` | Practice-account bot that logs real fill times and prices for the nearest-miss trade |
 | `docs/` | Broker and API research, and our claims table for the video |
